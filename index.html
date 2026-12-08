@@ -319,7 +319,7 @@ function renderRw(){
 
 // shop
 const MONO="https://send.monobank.ua/jar/ВСТАВЬ_СВОЮ_БАНКУ";
-const API_URL="";let PR=null;
+const API_URL="https://shy-mouse-32c1click-ua-server.catverseclub.workers.dev";let PR=null;
 const SI=[["🤖","Auto-tap bot",30,50,"bot"],["⚡","x2 · 1h",15,25,"x2"],["👑","skin",60,100,"skin"],["🔋","Energy refill",10,15,"refill"]];
 function grant(k){if(k=="bot")S.at=1;else if(k=="x2")S.bu=Math.max(Date.now(),S.bu)+36e5;else if(k=="refill")S.e=maxE();else if(k=="skin"){const n=["Neon","Space"].find(x=>!S.sk.includes(x));if(n){S.sk.push(n);S.eq=n;skinApply()}}save();paint();toast("✅ "+t("ok"))}
 async function payStars(k){const tg=window.Telegram&&Telegram.WebApp;if(!tg||!tg.openInvoice||!TGI){toast(t("nost"));return}
